@@ -86,7 +86,7 @@ Focused on **SOC Operations**, **Threat Intelligence & Hunting**, **Network Defe
 ---
 
 ### Connect With Me
-- **Portfolio:** https://ais-pre-v7bha7ohmvqclnwghekczv-703940911447.asia-east1.run.app
+- **Portfolio:** https://abdullahansar-portfolio.ai.studio/
 - **LinkedIn:** https://www.linkedin.com/in/abdullah-ansar-91485037a
 - **Email:** abdullahansar483@gmail.com · 2603669@students.au.edu.pk
 
