@@ -16,15 +16,23 @@ Focused on **SOC Operations**, **Threat Intelligence & Hunting**, **Network Defe
 ### About Me
 - Pursuing **BS Cybersecurity** at **Air University Islamabad (NCSA, E-9 Campus)** (`2026 – 2030`)
 - Passionate about **Blue Team / SOC workflows**, log correlation, **MITRE ATT&CK** mapping, and **OSINT** investigations
-- Building live **threat intelligence consoles**, **security web apps**, and **detection labs** while exploring **Cloud & AI Security**
+- Building **fuzzing telemetry & SAST consoles**, live **threat intelligence platforms**, **security web apps**, and **detection labs**
 - Currently open to **cybersecurity internships**, **SOC trainee roles**, **CTFs**, and collaborative projects
 - Based in **Islamabad, Pakistan**
 
 ---
 
-### Featured Projects (3)
+### Featured Projects (4)
 
-#### 1. ThreatNova — Live Threat Intel Console · 19 Streams & CISA KEV
+#### 1. TraceFuzz — Fuzzing Telemetry, SAST & Triage Console
+[![TraceFuzz Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=900&color=FF6B7F&background=0D0507&vCenter=true&width=720&height=42&lines=%3E+Live+fuzzing+3+parser+targets+over+WebSockets;%3E+SHA-256+delta-cached+SAST+%C2%B7+OSV.dev+%C2%B7+CISA+KEV+%C2%B7+EPSS;%3E+SARIF+2.1.0+%C2%B7+CycloneDX+1.5+SBOM+%C2%B7+CSV+%26+audit+JSON;%3E+HMAC-SHA256+worker+sync+%C2%B7+AES-256-GCM+encrypted+fixtures)](https://tracefuzz.ai.studio/)
+
+A real-time defensive security console uniting live **WebSocket** fuzzing telemetry, **SHA-256 delta-cached SAST** scanning, **OSV.dev / CISA KEV / EPSS** enrichment, distributed worker sync, and industry-standard exports (`SARIF 2.1.0`, `CycloneDX 1.5`, formula-safe `CSV`, and audit `JSON`).  
+**Stack:** `React 19` `TypeScript` `WebSockets` `SARIF 2.1.0` `CycloneDX` · **[Open Live Site ↗](https://tracefuzz.ai.studio/)**
+
+---
+
+#### 2. ThreatNova — Live Threat Intel Console · 19 Streams & CISA KEV
 [![ThreatNova Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=900&color=FF2E4D&background=0D0507&vCenter=true&width=720&height=42&lines=%3E+19+live+security+feeds+%C2%B7+CISA+KEV+synced+every+10m;%3E+Server-side+AI+briefings+%26+IOC+triage+(URL+%2F+IP+%2F+CVE+%2F+Hash);%3E+HKDF-SHA256+%2B+AES-256-GCM+encrypted+analyst+vaults+online;%3E+Bilingual+English+%26+Urdu+(RTL)+console+%C2%B7+Default-deny+rules)](https://threatnova.ai.studio/)
 
 A real-time threat intelligence console fusing 19 live research streams (Unit 42, Cisco Talos, Krebs, BleepingComputer) with the official **CISA KEV** catalog, server-side AI briefings, deterministic IOC triage, bilingual **English / Urdu (RTL)** support, and zero-plaintext encrypted cloud accounts.  
@@ -32,7 +40,7 @@ A real-time threat intelligence console fusing 19 live research streams (Unit 42
 
 ---
 
-#### 2. CyberShield 360 — Security Workspace Web App 
+#### 3. CyberShield 360 — Security Workspace Web App
 [![CyberShield 360 Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=900&color=FF6B7F&background=0D0507&vCenter=true&width=720&height=42&lines=%3E+Encrypted+on-device+password+vault+%26+breach+checker+ready;%3E+MalwareScan+%C2%B7+MailGuard+%C2%B7+LinkLens+modules+active;%3E+PhisAware+Lab+interactive+awareness+training+online;%3E+Scan+history+%C2%B7+Ctrl%2BK+quick+search+%C2%B7+2FA-protected+login)](https://cybershield-360.ai.studio/)
 
 An on-device security workspace combining awareness labs, credential protection, and rapid file, email, and URL threat analysis utilities in one unified browser dashboard.  
@@ -40,7 +48,7 @@ An on-device security workspace combining awareness labs, credential protection,
 
 ---
 
-#### 3. Endpoint Threat Hunter — Mini SOC Detection Lab
+#### 4. Endpoint Threat Hunter — Mini SOC Detection Lab
 [![Endpoint Threat Hunter Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=900&color=FF2E4D&background=0D0507&vCenter=true&width=720&height=42&lines=%3E+Ingesting+Sysmon+%26+Auditd+endpoint+telemetry+logs...;%3E+Correlating+events+into+MITRE+ATT%26CK-mapped+alerts;%3E+Whitelisting+benign+admin+activity+%26+scoring+host+risk;%3E+Attack-chain+detection+%C2%B7+Exportable+incident+reports+ready)](https://abdullah-cybersec-collab.github.io/threat-hunter/)
 
 A rule-based endpoint threat hunting engine that correlates **Sysmon**, **Auditd**, and security logs into actionable, **MITRE ATT&CK**-mapped alerts with host risk scoring and exportable incident reports.  
@@ -55,17 +63,23 @@ A rule-based endpoint threat hunting engine that correlates **Sysmon**, **Auditd
 ![Threat Hunting](https://img.shields.io/badge/Threat_Hunting-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![CTI](https://img.shields.io/badge/CTI-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![CISA KEV](https://img.shields.io/badge/CISA_KEV-ff2e4d?style=flat-square&logoColor=white)
+![EPSS / OSV](https://img.shields.io/badge/EPSS_%2F_OSV-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![IOC Triage](https://img.shields.io/badge/IOC_Triage-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-ff2e4d?style=flat-square&logoColor=white)
 ![SIEM](https://img.shields.io/badge/SIEM_Integration-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![IAM](https://img.shields.io/badge/IAM-1a0a0e?style=flat-square&logoColor=ff4d67)
 
-**Offensive, Crypto & Tools**  
+**AppSec, Crypto & Tools**  
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-0d0507?style=flat-square&logo=kalilinux&logoColor=ff2e4d)
 ![WebSploit](https://img.shields.io/badge/WebSploit-1a0a0e?style=flat-square&logoColor=ff4d67)
+![SAST](https://img.shields.io/badge/SAST-1a0a0e?style=flat-square&logoColor=ff4d67)
+![Fuzzing](https://img.shields.io/badge/Fuzzing-ff2e4d?style=flat-square&logoColor=white)
+![SARIF 2.1.0](https://img.shields.io/badge/SARIF_2.1.0-1a0a0e?style=flat-square&logoColor=ff4d67)
+![CycloneDX](https://img.shields.io/badge/CycloneDX_1.5-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![Sysmon](https://img.shields.io/badge/Sysmon-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![Auditd](https://img.shields.io/badge/Auditd-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![AES-256-GCM](https://img.shields.io/badge/AES--256--GCM-1a0a0e?style=flat-square&logoColor=ff4d67)
+![HMAC-SHA256](https://img.shields.io/badge/HMAC--SHA256-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![VS Code](https://img.shields.io/badge/VS_Code-0d0507?style=flat-square&logo=visualstudiocode&logoColor=ff2e4d)
 ![GitHub](https://img.shields.io/badge/GitHub-0d0507?style=flat-square&logo=github&logoColor=ff2e4d)
 
@@ -75,6 +89,7 @@ A rule-based endpoint threat hunting engine that correlates **Sysmon**, **Auditd
 ![TypeScript](https://img.shields.io/badge/TypeScript-0d0507?style=flat-square&logo=typescript&logoColor=ff2e4d)
 ![React](https://img.shields.io/badge/React_19-0d0507?style=flat-square&logo=react&logoColor=ff2e4d)
 ![Express](https://img.shields.io/badge/Express-0d0507?style=flat-square&logo=express&logoColor=ff2e4d)
+![WebSockets](https://img.shields.io/badge/WebSockets-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d0507?style=flat-square&logo=javascript&logoColor=ff2e4d)
 ![HTML5](https://img.shields.io/badge/HTML5-0d0507?style=flat-square&logo=html5&logoColor=ff2e4d)
 ![CSS3](https://img.shields.io/badge/CSS3-0d0507?style=flat-square&logo=css3&logoColor=ff2e4d)
