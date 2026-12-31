@@ -16,18 +16,35 @@ Focused on **SOC Operations**, **Threat Intelligence & Hunting**, **Network Defe
 ### About Me
 - Pursuing **BS Cybersecurity** at **Air University Islamabad (NCSA, E-9 Campus)** (`2026 – 2030`)
 - Passionate about **Blue Team / SOC workflows**, log correlation, **MITRE ATT&CK** mapping, and **OSINT** investigations
-- Building practical security web apps and detection labs while exploring **Cloud & AI Security**
+- Building live **threat intelligence consoles**, **security web apps**, and **detection labs** while exploring **Cloud & AI Security**
 - Currently open to **cybersecurity internships**, **SOC trainee roles**, **CTFs**, and collaborative projects
 - Based in **Islamabad, Pakistan**
 
 ---
 
-### Featured Projects
+### Featured Projects (3)
 
-| Project | Role / Focus | Stack | Live |
-| :--- | :--- | :--- | :---: |
-| **CyberShield 360** | Security Workspace Web App *(Team of 3)* — encrypted vault, breach checker, MalwareScan, MailGuard, LinkLens, PhisAware Lab, Ctrl+K search & 2FA login | `HTML` `CSS` `JavaScript` `Security UI` | [Open App](https://cybershield-360.ai.studio/) |
-| **Endpoint Threat Hunter** | Mini SOC Detection Lab — correlates Sysmon, Auditd & security logs into MITRE ATT&CK-mapped alerts with host risk scoring & incident reports | `Sysmon` `Auditd` `MITRE ATT&CK` `Log Analysis` | [Open Lab](https://abdullah-cybersec-collab.github.io/threat-hunter/) |
+#### 1. ThreatNova — Live Threat Intel Console · 19 Streams & CISA KEV
+[![ThreatNova Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=900&color=FF2E4D&background=0D0507&vCenter=true&width=720&height=42&lines=%3E+19+live+security+feeds+%C2%B7+CISA+KEV+synced+every+10m;%3E+Server-side+AI+briefings+%26+IOC+triage+(URL+%2F+IP+%2F+CVE+%2F+Hash);%3E+HKDF-SHA256+%2B+AES-256-GCM+encrypted+analyst+vaults+online;%3E+Bilingual+English+%26+Urdu+(RTL)+console+%C2%B7+Default-deny+rules)](https://threatnova.ai.studio/)
+
+A real-time threat intelligence console fusing 19 live research streams (Unit 42, Cisco Talos, Krebs, BleepingComputer) with the official **CISA KEV** catalog, server-side AI briefings, deterministic IOC triage, bilingual **English / Urdu (RTL)** support, and zero-plaintext encrypted cloud accounts.  
+**Stack:** `React 19` `TypeScript` `Express` `Firebase` `AES-256-GCM` · **[Open Live Site ↗](https://threatnova.ai.studio/)**
+
+---
+
+#### 2. CyberShield 360 — Security Workspace Web App 
+[![CyberShield 360 Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=900&color=FF6B7F&background=0D0507&vCenter=true&width=720&height=42&lines=%3E+Encrypted+on-device+password+vault+%26+breach+checker+ready;%3E+MalwareScan+%C2%B7+MailGuard+%C2%B7+LinkLens+modules+active;%3E+PhisAware+Lab+interactive+awareness+training+online;%3E+Scan+history+%C2%B7+Ctrl%2BK+quick+search+%C2%B7+2FA-protected+login)](https://cybershield-360.ai.studio/)
+
+An on-device security workspace combining awareness labs, credential protection, and rapid file, email, and URL threat analysis utilities in one unified browser dashboard.  
+**Stack:** `HTML` `CSS` `JavaScript` `Security UI` · **[Open Live Site ↗](https://cybershield-360.ai.studio/)**
+
+---
+
+#### 3. Endpoint Threat Hunter — Mini SOC Detection Lab
+[![Endpoint Threat Hunter Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=900&color=FF2E4D&background=0D0507&vCenter=true&width=720&height=42&lines=%3E+Ingesting+Sysmon+%26+Auditd+endpoint+telemetry+logs...;%3E+Correlating+events+into+MITRE+ATT%26CK-mapped+alerts;%3E+Whitelisting+benign+admin+activity+%26+scoring+host+risk;%3E+Attack-chain+detection+%C2%B7+Exportable+incident+reports+ready)](https://abdullah-cybersec-collab.github.io/threat-hunter/)
+
+A rule-based endpoint threat hunting engine that correlates **Sysmon**, **Auditd**, and security logs into actionable, **MITRE ATT&CK**-mapped alerts with host risk scoring and exportable incident reports.  
+**Stack:** `Sysmon` `Auditd` `MITRE ATT&CK` `Log Analysis` · **[Open Lab ↗](https://abdullah-cybersec-collab.github.io/threat-hunter/)**
 
 ---
 
@@ -37,24 +54,31 @@ Focused on **SOC Operations**, **Threat Intelligence & Hunting**, **Network Defe
 ![SOC Monitoring](https://img.shields.io/badge/SOC_Monitoring-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![Threat Hunting](https://img.shields.io/badge/Threat_Hunting-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![CTI](https://img.shields.io/badge/CTI-1a0a0e?style=flat-square&logoColor=ff4d67)
+![CISA KEV](https://img.shields.io/badge/CISA_KEV-ff2e4d?style=flat-square&logoColor=white)
+![IOC Triage](https://img.shields.io/badge/IOC_Triage-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-ff2e4d?style=flat-square&logoColor=white)
 ![SIEM](https://img.shields.io/badge/SIEM_Integration-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![IAM](https://img.shields.io/badge/IAM-1a0a0e?style=flat-square&logoColor=ff4d67)
 
-**Offensive & Tools**  
+**Offensive, Crypto & Tools**  
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-0d0507?style=flat-square&logo=kalilinux&logoColor=ff2e4d)
 ![WebSploit](https://img.shields.io/badge/WebSploit-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![Sysmon](https://img.shields.io/badge/Sysmon-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![Auditd](https://img.shields.io/badge/Auditd-1a0a0e?style=flat-square&logoColor=ff4d67)
+![AES-256-GCM](https://img.shields.io/badge/AES--256--GCM-1a0a0e?style=flat-square&logoColor=ff4d67)
 ![VS Code](https://img.shields.io/badge/VS_Code-0d0507?style=flat-square&logo=visualstudiocode&logoColor=ff2e4d)
 ![GitHub](https://img.shields.io/badge/GitHub-0d0507?style=flat-square&logo=github&logoColor=ff2e4d)
 
-**Languages & Cloud**  
+**Languages, Web & Cloud**  
 ![Python](https://img.shields.io/badge/Python-0d0507?style=flat-square&logo=python&logoColor=ff2e4d)
 ![C++](https://img.shields.io/badge/C%2B%2B-0d0507?style=flat-square&logo=cplusplus&logoColor=ff2e4d)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d0507?style=flat-square&logo=typescript&logoColor=ff2e4d)
+![React](https://img.shields.io/badge/React_19-0d0507?style=flat-square&logo=react&logoColor=ff2e4d)
+![Express](https://img.shields.io/badge/Express-0d0507?style=flat-square&logo=express&logoColor=ff2e4d)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d0507?style=flat-square&logo=javascript&logoColor=ff2e4d)
 ![HTML5](https://img.shields.io/badge/HTML5-0d0507?style=flat-square&logo=html5&logoColor=ff2e4d)
 ![CSS3](https://img.shields.io/badge/CSS3-0d0507?style=flat-square&logo=css3&logoColor=ff2e4d)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d0507?style=flat-square&logo=javascript&logoColor=ff2e4d)
+![Firebase](https://img.shields.io/badge/Firebase_%26_Firestore_Rules-0d0507?style=flat-square&logo=firebase&logoColor=ff2e4d)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-0d0507?style=flat-square&logo=googlecloud&logoColor=ff2e4d)
 ![Microsoft Azure](https://img.shields.io/badge/Azure-0d0507?style=flat-square&logo=microsoftazure&logoColor=ff2e4d)
 ![Microsoft 365](https://img.shields.io/badge/M365_Defense-1a0a0e?style=flat-square&logoColor=ff4d67)
